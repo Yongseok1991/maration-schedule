@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:24:39.967Z",
+  "updatedAt": "2026-11-28T16:39:58.467Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 976,
   "races": [
@@ -13275,7 +13275,7 @@
       "contact": "010-4985-5878",
       "registration_period": "2026년7월31일~2026년11월28일",
       "homepage": "http://runwithus.co.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41741"
     },
     {
