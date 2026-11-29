@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:39:58.467Z",
+  "updatedAt": "2026-11-29T05:44:17.947Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 976,
   "races": [
@@ -14466,14 +14466,14 @@
     {
       "id": "41930",
       "name": "제6회 산악울트라 UTMB,ITRA",
-      "date_display": "2027년4월11일",
-      "date_iso": "2027-04-11",
+      "date_display": "2027년4월18일",
+      "date_iso": "2027-04-18",
       "distances": "90km",
       "region": "서울",
       "place": "수서역7번출구",
       "organizer": "(사)한국산악마라톤연맹",
       "contact": "02-424-2195",
-      "registration_period": "2026년10월15일~2026년12월15일",
+      "registration_period": "2026년10월15일~2027년3월31일",
       "homepage": "http://koreatrail.net",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41930"
