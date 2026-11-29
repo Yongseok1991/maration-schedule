@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T05:44:17.947Z",
+  "updatedAt": "2026-11-29T16:45:16.107Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 976,
+  "count": 983,
   "races": [
     {
       "id": "40976",
@@ -13365,7 +13365,7 @@
       "contact": "1600-4525",
       "registration_period": "2026년9월22일~2026년11월29일",
       "homepage": "http://seoulloverun.com",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41891"
     },
     {
@@ -13999,6 +13999,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41957"
     },
     {
+      "id": "41996",
+      "name": "스노우 트레일 런 태백 2027",
+      "date_display": "2027년1월24일",
+      "date_iso": "2027-01-24",
+      "distances": "17k",
+      "region": "강원",
+      "place": "태백 고원체육관",
+      "organizer": "태백철인3종협회",
+      "contact": "010-5605-9059",
+      "registration_period": "2026년11월25일~2026년12월31일",
+      "homepage": "http://snowtrail.kr",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41996"
+    },
+    {
       "id": "41993",
       "name": "대관령시리즈 겨울편 트레일런&트레킹",
       "date_display": "2027년1월30일",
@@ -14344,6 +14359,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41986"
     },
     {
+      "id": "42002",
+      "name": "제15회 산불예방 남산 우정마라톤",
+      "date_display": "2027년3월14일",
+      "date_iso": "2027-03-14",
+      "distances": "15km",
+      "region": "서울",
+      "place": "장충단공원 (장충단 야구장 앞",
+      "organizer": "(사)한국산악마라톤연맹",
+      "contact": "02-424-2195",
+      "registration_period": "2026년11월29일~2027년2월14일",
+      "homepage": "http://koreatrail.net",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42002"
+    },
+    {
       "id": "41995",
       "name": "2027 제11회 포항철강마라톤",
       "date_display": "2027년3월20일",
@@ -14417,6 +14447,21 @@
       "homepage": "http://www.hcmrt.or.kr/ko/index.html",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41980"
+    },
+    {
+      "id": "41997",
+      "name": "장수트레일레이스 Spring 노스페이스",
+      "date_display": "2027년4월3일",
+      "date_iso": "2027-04-03",
+      "distances": "JTR 70",
+      "region": "전북",
+      "place": "장수종합경기장",
+      "organizer": "주식회사 락앤런",
+      "contact": "063-353-2025",
+      "registration_period": "2026년12월2일~2027년2월31일",
+      "homepage": "http://rocknrun.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41997"
     },
     {
       "id": "41984",
@@ -14597,6 +14642,66 @@
       "homepage": "http://amarunsb.com/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41968"
+    },
+    {
+      "id": "42000",
+      "name": "2027 쿨밸리트레일레이스",
+      "date_display": "2027년7월18일",
+      "date_iso": "2027-07-18",
+      "distances": "18km",
+      "region": "전북",
+      "place": "장수종합경기장",
+      "organizer": "주식회사 락앤런",
+      "contact": "063-353-2025",
+      "registration_period": "2027년3월1일~2027년5월31일",
+      "homepage": "http://rocknrun.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42000"
+    },
+    {
+      "id": "42001",
+      "name": "2027 장수 나이트 트레일",
+      "date_display": "2027년8월14일",
+      "date_iso": "2027-08-14",
+      "distances": "38K",
+      "region": "전북",
+      "place": "장수종합경기장",
+      "organizer": "락앤런",
+      "contact": "063-353-2025",
+      "registration_period": "2027년4월27일~2026년11월27일",
+      "homepage": "http://rocknrun.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42001"
+    },
+    {
+      "id": "42003",
+      "name": "제40회 김완기배 UTMB지리산 종주",
+      "date_display": "2027년8월15일",
+      "date_iso": "2027-08-15",
+      "distances": "42km,40km",
+      "region": "전남",
+      "place": "화엄사,중산리,중산리",
+      "organizer": "(사)한국산악마라톤목포연맹",
+      "contact": "010-3631-1413",
+      "registration_period": "2026년11월29일~2027년7월31일",
+      "homepage": "http://koreatrail.net",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42003"
+    },
+    {
+      "id": "41998",
+      "name": "장수트레일레이스 Fall with 노스페이스",
+      "date_display": "2027년9월25일",
+      "date_iso": "2027-09-25",
+      "distances": "100km,JTR Miler,JTR 40J",
+      "region": "전북",
+      "place": "장수종합경기장",
+      "organizer": "주식회사 락앤런",
+      "contact": "063-353-2025",
+      "registration_period": "2027년2월10일~2027년6월10일",
+      "homepage": "http://rocknrun.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41998"
     },
     {
       "id": "41950",
