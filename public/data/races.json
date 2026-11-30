@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:18:46.836Z",
+  "updatedAt": "2026-11-30T20:51:46.444Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 983,
   "races": [
@@ -13545,7 +13545,7 @@
       "contact": "1866-1718",
       "registration_period": "2026년8월14일~2026년11월30일",
       "homepage": "http://roadracing.co.kr/",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41802"
     },
     {
@@ -14235,7 +14235,7 @@
       "contact": "031-575-7243",
       "registration_period": "2026년11월20일~2026년11월30일",
       "homepage": "http://ggimarathon.com",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41983"
     },
     {
@@ -14445,7 +14445,7 @@
       "contact": "055-931-9625",
       "registration_period": "2026년12월1일~2026년12월31일",
       "homepage": "http://www.hcmrt.or.kr/ko/index.html",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41980"
     },
     {
@@ -14505,7 +14505,7 @@
       "contact": "070-7766-1238",
       "registration_period": "2026년11월10일~2026년11월30일",
       "homepage": "http://k-player.or.kr/incheon2027",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41970"
     },
     {
@@ -14565,7 +14565,7 @@
       "contact": "054-241-0855",
       "registration_period": "2026년12월1일~2027년1월31일",
       "homepage": "http://www.phrun.co.kr/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41971"
     },
     {
@@ -14600,12 +14600,12 @@
     },
     {
       "id": "41964",
-      "name": "제39회지리산UTMB INDEX 및 ITRA",
+      "name": "제39회지리산UTMB INDEX/ITRA국제",
       "date_display": "2027년5월16일",
       "date_iso": "2027-05-16",
       "distances": "48km,40km",
       "region": "전남",
-      "place": "화엄사주차징",
+      "place": "화엄사주차징성삼재중산리",
       "organizer": "(사)한국산악마라톤전남광주연맹",
       "contact": "010-3631-1413",
       "registration_period": "2026년11월8일~2027년4월31일",
@@ -14625,7 +14625,7 @@
       "contact": "042-544-3809",
       "registration_period": "2026년12월1일~2027년4월30일",
       "homepage": "http://gultra100k.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41992"
     },
     {
@@ -14675,12 +14675,12 @@
     },
     {
       "id": "42003",
-      "name": "제40회 김완기배 UTMB지리산 종주",
+      "name": "제40회UTMBINDEX/ITRA 지리산 종주",
       "date_display": "2027년8월15일",
       "date_iso": "2027-08-15",
-      "distances": "42km,40km",
+      "distances": "48km,40km",
       "region": "전남",
-      "place": "화엄사,중산리,중산리",
+      "place": "화엄사성삼재중산리",
       "organizer": "(사)한국산악마라톤목포연맹",
       "contact": "010-3631-1413",
       "registration_period": "2026년11월29일~2027년7월31일",
