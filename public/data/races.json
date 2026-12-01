@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T20:51:46.444Z",
+  "updatedAt": "2026-12-01T14:25:10.352Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 983,
+  "count": 989,
   "races": [
     {
       "id": "40976",
@@ -14374,6 +14374,36 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42002"
     },
     {
+      "id": "42005",
+      "name": "2027성주참외전국마라톤",
+      "date_display": "2027년3월14일",
+      "date_iso": "2027-03-14",
+      "distances": "추후안내",
+      "region": "경북",
+      "place": "성주별고을운동장",
+      "organizer": "성주군체육회",
+      "contact": "054-931-1414",
+      "registration_period": "2026년12월21일~2026년12월31일",
+      "homepage": "http://sjmelon.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42005"
+    },
+    {
+      "id": "42010",
+      "name": "제2회 청춘레이스",
+      "date_display": "2027년3월14일",
+      "date_iso": "2027-03-14",
+      "distances": "하프,10km,5km",
+      "region": "서울",
+      "place": "우이천 다목적광장",
+      "organizer": "행복한가게",
+      "contact": "02-877-3335",
+      "registration_period": "2026년12월1일~2027년3월7일",
+      "homepage": "http://youngrace.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42010"
+    },
+    {
       "id": "41995",
       "name": "2027 제11회 포항철강마라톤",
       "date_display": "2027년3월20일",
@@ -14402,6 +14432,36 @@
       "homepage": "http://seoul-marathon.com",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41626"
+    },
+    {
+      "id": "42009",
+      "name": "제12회 김대중 평화 마라톤",
+      "date_display": "2027년3월27일",
+      "date_iso": "2027-03-27",
+      "distances": "하프,10km,5km",
+      "region": "서울",
+      "place": "뚝섬한강공원 수변무대",
+      "organizer": "김대중재단",
+      "contact": "02-569-5551",
+      "registration_period": "2026년12월1일~2027년3월21일",
+      "homepage": "http://kdjrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42009"
+    },
+    {
+      "id": "42007",
+      "name": "제24회 태화강 국제 마라톤",
+      "date_display": "2027년3월27일",
+      "date_iso": "2027-03-27",
+      "distances": "풀,하프,10km,5km",
+      "region": "울산",
+      "place": "태화강 국가정원 야외공연장",
+      "organizer": "(주)울산매일신문사",
+      "contact": "052-271-8701",
+      "registration_period": "2027년1월1일~2027년2월21일",
+      "homepage": "http://www.ulsanmaeilmara.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42007"
     },
     {
       "id": "41875",
@@ -14539,6 +14599,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41627"
     },
     {
+      "id": "42008",
+      "name": "2027 나눔 레이스 인 용인",
+      "date_display": "2027년4월18일",
+      "date_iso": "2027-04-18",
+      "distances": "10km,5km,15km",
+      "region": "경기",
+      "place": "세리박 위드 용인",
+      "organizer": "한국장애인문화협회 등",
+      "contact": "070-7722-1290",
+      "registration_period": "2026년12월1일~2026년12월15일",
+      "homepage": "http://nanumrun.or.kr/main.php",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42008"
+    },
+    {
       "id": "41946",
       "name": "2027 강릉 옥계헌화로11k RUN",
       "date_display": "2027년4월24일",
@@ -14563,9 +14638,9 @@
       "place": "포항종합운동장",
       "organizer": "민주평통포항시협의회",
       "contact": "054-241-0855",
-      "registration_period": "2026년12월1일~2027년1월31일",
+      "registration_period": "2026년12월20일~2027년1월31일",
       "homepage": "http://www.phrun.co.kr/",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41971"
     },
     {
@@ -14642,6 +14717,21 @@
       "homepage": "http://amarunsb.com/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41968"
+    },
+    {
+      "id": "42011",
+      "name": "제4회 마스터즈 하프 마라톤",
+      "date_display": "2027년5월23일",
+      "date_iso": "2027-05-23",
+      "distances": "하프,10km,5km",
+      "region": "서울",
+      "place": "뚝섬한강공원 수변무대",
+      "organizer": "(사)사회안전예방중앙회",
+      "contact": "02-2636-6543",
+      "registration_period": "2026년12월1일~2027년5월23일",
+      "homepage": "http://mastershalf.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42011"
     },
     {
       "id": "42000",
