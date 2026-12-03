@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:36:14.777Z",
+  "updatedAt": "2026-12-03T17:52:25.972Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 989,
   "races": [
@@ -13504,21 +13504,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41982"
     },
     {
-      "id": "41744",
-      "name": "2026 대전보문산트레일",
-      "date_display": "2026년12월6일",
-      "date_iso": "2026-12-06",
-      "distances": "15km",
-      "region": "대전",
-      "place": "오월드 주차장",
-      "organizer": "명품/파브코리아",
-      "contact": "010-3526-9120",
-      "registration_period": "2026년8월28일~2026년12월5일",
-      "homepage": "http://www.mtrailrun.kr/",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
-    },
-    {
       "id": "41710",
       "name": "2026 부산브릿지 마라톤",
       "date_display": "2026년12월6일",
@@ -13815,7 +13800,7 @@
       "contact": "010-3770-0910",
       "registration_period": "2026년11월3일~2026년12월2일",
       "homepage": "http://yssmarathon.com",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41951"
     },
     {
@@ -13918,7 +13903,7 @@
       "place": "신정교하부육상트랙구장",
       "organizer": "(사)대한생활체육마라톤협회",
       "contact": "1644-4219",
-      "registration_period": "2026년10월28일~2026년12월8일",
+      "registration_period": "2026년10월28일~2026년12월14일",
       "homepage": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41942"
@@ -13937,6 +13922,21 @@
       "homepage": "http://r.dgrunner.co.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41940"
+    },
+    {
+      "id": "41744",
+      "name": "2027 서울 불암산트레일",
+      "date_display": "2027년1월9일",
+      "date_iso": "2027-01-09",
+      "distances": "12km",
+      "region": "서울",
+      "place": "불암산자연공원관리사무소",
+      "organizer": "명품/파브코리아",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년11월28일~2027년1월8일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
     },
     {
       "id": "41919",
@@ -14038,9 +14038,9 @@
       "place": "화성궁평항일원",
       "organizer": "기호일보, 로드스포츠",
       "contact": "1600-3962",
-      "registration_period": "2026년11월23일~2026년11월20일",
+      "registration_period": "2026년11월23일~2027년1월15일",
       "homepage": "http://kihogprun.co.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41987"
     },
     {
@@ -14565,7 +14565,7 @@
       "contact": "070-7766-1238",
       "registration_period": "2026년12월3일~2026년12월30일",
       "homepage": "http://k-player.or.kr/incheon2027",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41970"
     },
     {
