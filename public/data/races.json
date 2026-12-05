@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:07:15.239Z",
+  "updatedAt": "2026-12-05T16:51:03.061Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 989,
   "races": [
@@ -14340,7 +14340,7 @@
       "contact": "051-710-2030",
       "registration_period": "2026년11월17일~2026년12월5일",
       "homepage": "http://dadaeporun.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41981"
     },
     {
