@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:55:11.221Z",
+  "updatedAt": "2026-12-06T16:50:44.163Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 989,
   "races": [
@@ -13755,7 +13755,7 @@
       "contact": "02-569-5551",
       "registration_period": "2026년8월7일~2026년12월6일",
       "homepage": "http://bamseom.com/",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41784"
     },
     {
@@ -14325,7 +14325,7 @@
       "contact": "055-210-6104",
       "registration_period": "2026년12월7일~2027년1월8일",
       "homepage": "http://www.cngmarathon.co.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41990"
     },
     {
