@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:21:40.237Z",
+  "updatedAt": "2026-12-07T21:26:59.645Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 998,
   "races": [
@@ -14383,9 +14383,9 @@
       "place": "부산 다대포해변공원 도로 앞",
       "organizer": "부산다대포마라톤조직위",
       "contact": "051-710-2030",
-      "registration_period": "2026년11월17일~2026년12월5일",
+      "registration_period": "2026년11월17일~2026년12월20일",
       "homepage": "http://dadaeporun.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41981"
     },
     {
@@ -14661,8 +14661,8 @@
     {
       "id": "41930",
       "name": "제6회 산악울트라 UTMB,ITRA",
-      "date_display": "2027년4월18일",
-      "date_iso": "2027-04-18",
+      "date_display": "2027년4월17일",
+      "date_iso": "2027-04-17",
       "distances": "90km",
       "region": "서울",
       "place": "수서역7번출구",
