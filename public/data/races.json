@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T21:26:59.645Z",
+  "updatedAt": "2026-12-08T09:55:23.916Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 998,
+  "count": 999,
   "races": [
     {
       "id": "40976",
@@ -13924,6 +13924,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41940"
     },
     {
+      "id": "42027",
+      "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+      "date_display": "2027년1월4일",
+      "date_iso": "2027-01-04",
+      "distances": "팀마라톤1500K",
+      "region": "기타",
+      "place": "전국",
+      "organizer": "컴포트",
+      "contact": "031-213-4749",
+      "registration_period": "2026년12월8일~2026년12월31일",
+      "homepage": "http://comport.kr/sub/NEVERSTOP/index.html",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42027"
+    },
+    {
       "id": "41744",
       "name": "2027 서울 불암산트레일",
       "date_display": "2027년1월9일",
@@ -14081,7 +14096,7 @@
       "distances": "10km,5km",
       "region": "서울",
       "place": "신정교하부육상트랙구장",
-      "organizer": "(사)대한생활체육마라톤협회",
+      "organizer": "(사)열린사회자원봉사연합",
       "contact": "1644-4219",
       "registration_period": "2026년11월25일~2027년1월27일",
       "homepage": "http://www.chocorun.kr/",
@@ -14120,7 +14135,7 @@
     },
     {
       "id": "41960",
-      "name": "2027 희망 청춘 런",
+      "name": "2027 낭만러너마라톤",
       "date_display": "2027년2월20일",
       "date_iso": "2027-02-20",
       "distances": "하프,10km,5km,32 km",
@@ -14128,7 +14143,7 @@
       "place": "신정교 하부 영롱이 억새구장",
       "organizer": "(사)중소자영업총연합회",
       "contact": "02-888-8805",
-      "registration_period": "2026년11월4일~2027년2월11일",
+      "registration_period": "2026년11월4일~2027년2월14일",
       "homepage": "http://hope-young.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41960"
