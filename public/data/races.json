@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:41:31.528Z",
+  "updatedAt": "2026-12-09T23:06:25.514Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 999,
   "races": [
@@ -13770,7 +13770,7 @@
       "contact": "02-424-2195",
       "registration_period": "2026년10월9일~2026년12월9일",
       "homepage": "http://koreatrail.net",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41914"
     },
     {
@@ -14878,9 +14878,9 @@
       "place": "고래불해수욕장일원 해안도로",
       "organizer": "영덕군",
       "contact": "010-5944-2686",
-      "registration_period": "2026년12월6일~2027년3월25일",
+      "registration_period": "2027년1월1일~2027년3월25일",
       "homepage": "http://www.runmp.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42024"
     },
     {
