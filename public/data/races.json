@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:05:48.592Z",
+  "updatedAt": "2026-12-11T07:57:19.965Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1005,
   "races": [
@@ -13714,21 +13714,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41966"
     },
     {
-      "id": "41642",
-      "name": "부산금정산성트레일",
-      "date_display": "2026년12월13일",
-      "date_iso": "2026-12-13",
-      "distances": "18km",
-      "region": "부산",
-      "place": "금정산성공원",
-      "organizer": "파브코리아/명품",
-      "contact": "010-3526-9120",
-      "registration_period": "2026년8월15일~2026년12월12일",
-      "homepage": "http://www.mtrailrun.kr/",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
-    },
-    {
       "id": "41745",
       "name": "제36회 진주마라톤",
       "date_display": "2026년12월13일",
@@ -13920,7 +13905,7 @@
       "contact": "010-3503-4558",
       "registration_period": "2026년10월28일~2026년12월10일",
       "homepage": "http://r.dgrunner.co.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41940"
     },
     {
@@ -13997,6 +13982,21 @@
       "homepage": "http://jcaaf.com/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41975"
+    },
+    {
+      "id": "41642",
+      "name": "광주 무등산트레일",
+      "date_display": "2027년1월17일",
+      "date_iso": "2027-01-17",
+      "distances": "20km",
+      "region": "광주",
+      "place": "증심사버스종점 표지석앞",
+      "organizer": "파브코리아/명품",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년12월6일~2027년1월16일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
     },
     {
       "id": "41957",
@@ -14833,7 +14833,7 @@
       "place": "포항종합운동장",
       "organizer": "민주평통포항시협의회",
       "contact": "054-241-0855",
-      "registration_period": "2026년12월20일~2027년1월31일",
+      "registration_period": "2026년12월17일~2027년1월31일",
       "homepage": "http://www.phrun.co.kr/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41971"
@@ -14906,7 +14906,7 @@
       "distances": "하프,10km,5km",
       "region": "서울",
       "place": "신정교 하부 영롱이 억새구장",
-      "organizer": "(사)대한생활체육연맹",
+      "organizer": "(사)행복한가게",
       "contact": "02-2636-7775",
       "registration_period": "2026년12월9일~2027년5월16일",
       "homepage": "http://roserun.kr/",
