@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:11:10.022Z",
+  "updatedAt": "2026-12-12T23:43:28.037Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1005,
   "races": [
@@ -13924,21 +13924,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42027"
     },
     {
-      "id": "41744",
-      "name": "2027 서울 불암산트레일",
-      "date_display": "2027년1월9일",
-      "date_iso": "2027-01-09",
-      "distances": "12km",
-      "region": "서울",
-      "place": "불암산자연공원관리사무소",
-      "organizer": "명품/파브코리아",
-      "contact": "010-3526-9120",
-      "registration_period": "2026년11월28일~2027년1월8일",
-      "homepage": "http://www.mtrailrun.kr/",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
-    },
-    {
       "id": "41919",
       "name": "2027 전마협 새해 동계 마라톤",
       "date_display": "2027년1월10일",
@@ -14087,6 +14072,21 @@
       "homepage": "http://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41931"
+    },
+    {
+      "id": "41744",
+      "name": "2027 대구 붕어빵트레일",
+      "date_display": "2027년2월14일",
+      "date_iso": "2027-02-14",
+      "distances": "22km",
+      "region": "대구",
+      "place": "앞산 강당골입구",
+      "organizer": "파브코리아/명품",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년12월1일~2027년2월13일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
     },
     {
       "id": "41989",
