@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T23:43:28.037Z",
+  "updatedAt": "2026-12-13T11:47:41.823Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1005,
+  "count": 1006,
   "races": [
     {
       "id": "40976",
@@ -14747,6 +14747,21 @@
       "homepage": "http://flowerrun.kr/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42037"
+    },
+    {
+      "id": "42041",
+      "name": "2027 고래마라톤",
+      "date_display": "2027년4월11일",
+      "date_iso": "2027-04-11",
+      "distances": "하프,10km,5km",
+      "region": "울산",
+      "place": "울산광역시 태화강 둔치",
+      "organizer": "울산광역시 남구육상연맹",
+      "contact": "010-4586-6945",
+      "registration_period": "2026년12월21일~2026년4월11일",
+      "homepage": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42041"
     },
     {
       "id": "41930",
