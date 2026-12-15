@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:05:44.217Z",
+  "updatedAt": "2026-12-15T04:31:44.815Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1006,
   "races": [
@@ -13890,7 +13890,7 @@
       "contact": "1644-4219",
       "registration_period": "2026년10월28일~2026년12월14일",
       "homepage": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41942"
     },
     {
@@ -14651,7 +14651,7 @@
       "distances": "10km,5km,7km",
       "region": "서울",
       "place": "한강공원 여의도 너른들판",
-      "organizer": "(주)비즈한국, 런앤런",
+      "organizer": "(주)비즈한국",
       "contact": "070-7706-1011",
       "registration_period": "2027년1월4일~2027년3월2일",
       "homepage": "http://www.burningrun.co.kr",
