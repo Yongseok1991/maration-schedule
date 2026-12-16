@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T03:30:36.547Z",
+  "updatedAt": "2026-12-16T18:41:33.770Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1011,
+  "count": 1014,
   "races": [
     {
       "id": "40976",
@@ -14794,6 +14794,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41930"
     },
     {
+      "id": "42050",
+      "name": "2027 무안 해안 노을길 걷기 및 마라톤",
+      "date_display": "2027년4월17일",
+      "date_iso": "2027-04-17",
+      "distances": "하프,10km,5km",
+      "region": "전남",
+      "place": "무안 낙지공원",
+      "organizer": "전국마라톤협회",
+      "contact": "042-638-1080",
+      "registration_period": "2026년12월16일~2027년3월31일",
+      "homepage": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42050"
+    },
+    {
       "id": "41627",
       "name": "제9회 오션뷰 기장바다마라톤",
       "date_display": "2027년4월18일",
@@ -14816,7 +14831,7 @@
       "distances": "10km,5km,15km",
       "region": "경기",
       "place": "세리박 위드 용인",
-      "organizer": "한국장애인문화협회 등",
+      "organizer": "2027나눔레이스 조직위원회",
       "contact": "070-7722-1290",
       "registration_period": "2026년12월1일~2027년1월15일",
       "homepage": "http://nanumrun.or.kr/main.php",
@@ -14837,6 +14852,21 @@
       "homepage": "http://www.cuk-sports.com/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42021"
+    },
+    {
+      "id": "42049",
+      "name": "2027 송도이봉주 마라톤",
+      "date_display": "2027년4월18일",
+      "date_iso": "2027-04-18",
+      "distances": "하프,10km,5km",
+      "region": "인천",
+      "place": "인천대학교 송도캠퍼스",
+      "organizer": "인천광역시육상연맹",
+      "contact": "1866-1718",
+      "registration_period": "2026년12월22일~2027년3월19일",
+      "homepage": "http://runsongdo.co.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42049"
     },
     {
       "id": "41946",
@@ -14865,7 +14895,7 @@
       "contact": "054-241-0855",
       "registration_period": "2026년12월17일~2027년1월31일",
       "homepage": "http://www.phrun.co.kr/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41971"
     },
     {
@@ -14882,6 +14912,21 @@
       "homepage": "http://run.ksilbo.co.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42043"
+    },
+    {
+      "id": "42028",
+      "name": "제5회 덕유산 육십령 구천동종주",
+      "date_display": "2027년5월2일",
+      "date_iso": "2027-05-02",
+      "distances": "33km",
+      "region": "경남",
+      "place": "육십령휴게소",
+      "organizer": "(사)한국산악마라톤연맹",
+      "contact": "02-424-2195",
+      "registration_period": "2026년12월8일~2027년4월31일",
+      "homepage": "http://koreatrail.net",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42028"
     },
     {
       "id": "42048",
