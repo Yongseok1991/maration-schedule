@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T04:31:44.815Z",
+  "updatedAt": "2026-12-16T03:30:36.547Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1006,
+  "count": 1011,
   "races": [
     {
       "id": "40976",
@@ -14509,6 +14509,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41995"
     },
     {
+      "id": "42046",
+      "name": "제17회 여의도 벚꽃 마라톤대회",
+      "date_display": "2027년3월20일",
+      "date_iso": "2027-03-20",
+      "distances": "하프,10km,5km",
+      "region": "서울",
+      "place": "신정교하부육상트랙구장",
+      "organizer": "(사)대한생활체육마라톤협회",
+      "contact": "1644-4219",
+      "registration_period": "2026년12월16일~2027년2월22일",
+      "homepage": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42046"
+    },
+    {
       "id": "41626",
       "name": "2027 서울마라톤",
       "date_display": "2027년3월21일",
@@ -14803,7 +14818,7 @@
       "place": "세리박 위드 용인",
       "organizer": "한국장애인문화협회 등",
       "contact": "070-7722-1290",
-      "registration_period": "2026년12월1일~2026년12월15일",
+      "registration_period": "2026년12월1일~2027년1월15일",
       "homepage": "http://nanumrun.or.kr/main.php",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42008"
@@ -14854,6 +14869,36 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41971"
     },
     {
+      "id": "42043",
+      "name": "제25회 울산커플마라톤",
+      "date_display": "2027년4월25일",
+      "date_iso": "2027-04-25",
+      "distances": "10km,5km",
+      "region": "울산",
+      "place": "울산대공원 남문광장",
+      "organizer": "경상일보",
+      "contact": "052-220-0613",
+      "registration_period": "2027년1월6일~2027년2월14일",
+      "homepage": "http://run.ksilbo.co.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42043"
+    },
+    {
+      "id": "42048",
+      "name": "제20회 대전한밭 울트라마라톤",
+      "date_display": "2027년5월8일",
+      "date_iso": "2027-05-08",
+      "distances": "100km,50km",
+      "region": "대전",
+      "place": "대전광역시 서구 둔산대로117",
+      "organizer": "대한울트라마라톤 대전지맹",
+      "contact": "010-7353-8966",
+      "registration_period": "2026년12월22일~2027년4월16일",
+      "homepage": "http://dhultra.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42048"
+    },
+    {
       "id": "41907",
       "name": "소아암환우돕기 제24회 서울시민마라톤",
       "date_display": "2027년5월9일",
@@ -14897,6 +14942,36 @@
       "homepage": "http://koreatrail.net",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41964"
+    },
+    {
+      "id": "42047",
+      "name": "울산 런 페스타 (U-RUN)",
+      "date_display": "2027년5월16일",
+      "date_iso": "2027-05-16",
+      "distances": "하프,10km,5km",
+      "region": "울산",
+      "place": "울산 문수 국제양궁장",
+      "organizer": "울산문화방송(주)",
+      "contact": "052-295-7779",
+      "registration_period": "2026년12월22일~2027년5월15일",
+      "homepage": "http://www.ulsanrunfesta.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42047"
+    },
+    {
+      "id": "42044",
+      "name": "2027 아산 이봉주 희망나눔 마라톤",
+      "date_display": "2027년5월16일",
+      "date_iso": "2027-05-16",
+      "distances": "10km,5km",
+      "region": "충남",
+      "place": "선문대학교",
+      "organizer": "주식회사 오소컴퍼니",
+      "contact": "010-4985-5878",
+      "registration_period": "2026년12월15일~2018년4월30일",
+      "homepage": "http://sunmoonrun2027.imweb.me/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42044"
     },
     {
       "id": "41992",
