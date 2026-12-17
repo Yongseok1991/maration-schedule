@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T04:45:15.252Z",
+  "updatedAt": "2026-12-17T14:53:45.980Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1014,
+  "count": 1017,
   "races": [
     {
       "id": "40976",
@@ -14203,7 +14203,7 @@
       "place": "여의도(한강) 물빛광장",
       "organizer": "(사)한국마라톤연맹",
       "contact": "02-2647-4488",
-      "registration_period": "2026년11월12일~2027년1월10일",
+      "registration_period": "2026년11월12일~2027년1월19일",
       "homepage": "http://dkrun.co.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41631"
@@ -14329,6 +14329,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41901"
     },
     {
+      "id": "42051",
+      "name": "서대문독립민주마라톤",
+      "date_display": "2027년3월1일",
+      "date_iso": "2027-03-01",
+      "distances": "10km,5km,3.1km 걷기",
+      "region": "서울",
+      "place": "서대문형무소공원",
+      "organizer": "서대문독립민주마라톤집행위",
+      "contact": "02-303-9130",
+      "registration_period": "2026년12월17일~2027년1월28일",
+      "homepage": "http://sdmrun.com",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42051"
+    },
+    {
       "id": "42039",
       "name": "2027 안양천 새봄맞이 마라톤",
       "date_display": "2027년3월6일",
@@ -14417,6 +14432,21 @@
       "homepage": "http://www.cngmarathon.co.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41990"
+    },
+    {
+      "id": "42052",
+      "name": "제5회 코리아 오픈 레이스",
+      "date_display": "2027년3월13일",
+      "date_iso": "2027-03-13",
+      "distances": "하프,10km,5km,마니아",
+      "region": "서울",
+      "place": "서울 뚝섬한강공원 수변광장",
+      "organizer": "컬처런",
+      "contact": "02-3210-1666",
+      "registration_period": "2026년12월18일~2027년1월31일",
+      "homepage": "http://www.koreaopenrace.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42052"
     },
     {
       "id": "41981",
@@ -14578,8 +14608,8 @@
       "place": "태화강 국가정원 야외공연장",
       "organizer": "(주)울산매일신문사",
       "contact": "052-271-8701",
-      "registration_period": "2027년1월1일~2027년2월21일",
-      "homepage": "http://www.ulsanmaeilmara.com",
+      "registration_period": "2027년1월11일~2027년2월4일",
+      "homepage": "http://marathon.iusm.co.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42007"
     },
@@ -14777,6 +14807,21 @@
       "homepage": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42041"
+    },
+    {
+      "id": "42053",
+      "name": "2027 부안해변마라톤",
+      "date_display": "2027년4월11일",
+      "date_iso": "2027-04-11",
+      "distances": "하프,10km,5km",
+      "region": "전북",
+      "place": "부안군 변산해수욕장",
+      "organizer": "부안군육상연맹",
+      "contact": "010-0625-9898",
+      "registration_period": "2026년12월30일~2027년1월31일",
+      "homepage": "http://buan.myrunup.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42053"
     },
     {
       "id": "41930",
