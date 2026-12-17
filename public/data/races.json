@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:53:45.980Z",
+  "updatedAt": "2026-12-17T20:19:29.329Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1017,
   "races": [
@@ -14445,7 +14445,7 @@
       "contact": "02-3210-1666",
       "registration_period": "2026년12월18일~2027년1월31일",
       "homepage": "http://www.koreaopenrace.com",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42052"
     },
     {
