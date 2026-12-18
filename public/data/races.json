@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:42:51.325Z",
+  "updatedAt": "2026-12-18T20:20:54.749Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1017,
   "races": [
@@ -13950,7 +13950,7 @@
       "contact": "061-921-5500",
       "registration_period": "2026년11월9일~2026년12월18일",
       "homepage": "http://ysmarathon.co.kr/info/summary",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41944"
     },
     {
