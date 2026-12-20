@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:05:48.558Z",
+  "updatedAt": "2026-12-20T19:49:23.664Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1018,
   "races": [
@@ -14130,7 +14130,7 @@
       "contact": "042-638-1080",
       "registration_period": "2026년9월16일~2026년12월20일",
       "homepage": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41877"
     },
     {
@@ -14460,7 +14460,7 @@
       "contact": "051-710-2030",
       "registration_period": "2026년11월17일~2026년12월20일",
       "homepage": "http://dadaeporun.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41981"
     },
     {
@@ -14655,7 +14655,7 @@
       "contact": "070-7703-3150",
       "registration_period": "2026년12월21일~2027년2월28일",
       "homepage": "http://www.masanmarathon.or.kr/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41974"
     },
     {
@@ -14785,7 +14785,7 @@
       "date_iso": "2027-04-11",
       "distances": "하프,10km,5km",
       "region": "서울",
-      "place": "안양천 영롱이 억새구장",
+      "place": "신정교하부영롱이 억새구장",
       "organizer": "(사)대한생활체육연맹",
       "contact": "02-2636-7775",
       "registration_period": "2026년12월9일~2027년4월4일",
