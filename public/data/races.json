@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:49:23.664Z",
+  "updatedAt": "2026-12-21T04:02:37.686Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1018,
   "races": [
@@ -14263,9 +14263,9 @@
       "place": "수원종합운동장",
       "organizer": "경기신문",
       "contact": "031-575-7243",
-      "registration_period": "2026년11월20일~2026년11월30일",
+      "registration_period": "2026년11월20일~2026년12월31일",
       "homepage": "http://ggimarathon.com",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41983"
     },
     {
@@ -14803,9 +14803,9 @@
       "place": "울산광역시 태화강 둔치",
       "organizer": "울산광역시 남구육상연맹",
       "contact": "010-4586-6945",
-      "registration_period": "2026년12월21일~2026년4월11일",
+      "registration_period": "2026년12월21일~2027년4월11일",
       "homepage": "http://gorae-2027-load-check.poisedname32.chatgpt.site/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42041"
     },
     {
