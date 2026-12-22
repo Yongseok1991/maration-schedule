@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:40:32.979Z",
+  "updatedAt": "2026-12-22T15:35:58.835Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1018,
   "races": [
@@ -14825,7 +14825,7 @@
     },
     {
       "id": "41930",
-      "name": "제6회 산악울트라 UTMB,ITRA",
+      "name": "제6회 산악울트라 UTMB,ITRA트래킹",
       "date_display": "2027년4월17일",
       "date_iso": "2027-04-17",
       "distances": "90km",
@@ -15035,7 +15035,7 @@
     },
     {
       "id": "41964",
-      "name": "제39회지리산UTMB INDEX/ITRA국제",
+      "name": "제39회UTMB INDEX/ITRA지리산트레킹",
       "date_display": "2027년5월16일",
       "date_iso": "2027-05-16",
       "distances": "48km,40km",
@@ -15200,7 +15200,7 @@
     },
     {
       "id": "42003",
-      "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+      "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
       "date_display": "2027년8월15일",
       "date_iso": "2027-08-15",
       "distances": "48km,40km",
