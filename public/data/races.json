@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T04:53:43.393Z",
+  "updatedAt": "2026-12-23T15:32:10.595Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1018,
+  "count": 1029,
   "races": [
     {
       "id": "40976",
@@ -7054,6 +7054,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41568"
     },
     {
+      "id": "42063",
+      "name": "2027 무의도구석구석 국제트레일런",
+      "date_display": "2026년5월9일",
+      "date_iso": "2026-05-09",
+      "distances": "트레일런 12km",
+      "region": "경기",
+      "place": "하나개해수욕장",
+      "organizer": "서울신문, 영종구철인3종협 외",
+      "contact": "070-7719-5788",
+      "registration_period": "2026년12월22일~2027년4월9일",
+      "homepage": "http://cafe.naver.com/matrailrun",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42063"
+    },
+    {
       "id": "41418",
       "name": "2026 용인마라톤",
       "date_display": "2026년5월10일",
@@ -13969,6 +13984,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41975"
     },
     {
+      "id": "42067",
+      "name": "2027 전마협 새해맞이 무료초청10k 런",
+      "date_display": "2027년1월16일",
+      "date_iso": "2027-01-16",
+      "distances": "10km,5km",
+      "region": "충남",
+      "place": "금산세계인삼엑스포광장",
+      "organizer": "전국마라톤협회",
+      "contact": "042- 638-1080",
+      "registration_period": "2026년12월23일~2027년1월10일",
+      "homepage": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42067"
+    },
+    {
       "id": "41642",
       "name": "광주 무등산트레일",
       "date_display": "2027년1월17일",
@@ -13997,6 +14027,21 @@
       "homepage": "http://polarbearrun.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41957"
+    },
+    {
+      "id": "42064",
+      "name": "2027 똥바람 알통구보대회",
+      "date_display": "2027년1월23일",
+      "date_iso": "2027-01-23",
+      "distances": "6.32km",
+      "region": "강원",
+      "place": "철원군 승일공원 일원",
+      "organizer": "(재)철원문화재단",
+      "contact": "031-821-9902",
+      "registration_period": "2026년12월24일~2027년1월15일",
+      "homepage": "http://winterrun.co.kr",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42064"
     },
     {
       "id": "41996",
@@ -14344,6 +14389,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42051"
     },
     {
+      "id": "42066",
+      "name": "3·1절 108주년 기념 마라톤",
+      "date_display": "2027년3월1일",
+      "date_iso": "2027-03-01",
+      "distances": "하프,10km,5km",
+      "region": "경기",
+      "place": "국립인천대학교 송도캠퍼스 동문",
+      "organizer": "기호일보, 로드스포츠",
+      "contact": "1600-3962",
+      "registration_period": "2026년12월23일~2027년2월5일",
+      "homepage": "http://31day.co.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42066"
+    },
+    {
       "id": "42039",
       "name": "2027 안양천 새봄맞이 마라톤",
       "date_display": "2027년3월6일",
@@ -14357,6 +14417,21 @@
       "homepage": "http://new-spring.kr/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42039"
+    },
+    {
+      "id": "42059",
+      "name": "김해 부추 마라톤",
+      "date_display": "2027년3월6일",
+      "date_iso": "2027-03-06",
+      "distances": "하프,10km,5km",
+      "region": "경남",
+      "place": "김해대동생태체육공원 축구장",
+      "organizer": "김해대동면체육회, 전국러닝협회",
+      "contact": "042-710-2058",
+      "registration_period": "2026년12월22일~2027년2월24일",
+      "homepage": "http://www.gimhae-buchu.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42059"
     },
     {
       "id": "41959",
@@ -14704,6 +14779,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42013"
     },
     {
+      "id": "42060",
+      "name": "2027 영암벚꽃마라톤",
+      "date_display": "2027년4월3일",
+      "date_iso": "2027-04-03",
+      "distances": "10km,5km",
+      "region": "전남",
+      "place": "왕인박사유적지 일원",
+      "organizer": "영암군,영암군체육회",
+      "contact": "1600-4525",
+      "registration_period": "2026년12월28일~2027년1월31일",
+      "homepage": "http://yeongamrun.kr/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42060"
+    },
+    {
       "id": "41984",
       "name": "2027 영주소백산마라톤",
       "date_display": "2027년4월4일",
@@ -14717,6 +14807,36 @@
       "homepage": "http://www.sobaekmarathon.go.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41984"
+    },
+    {
+      "id": "42065",
+      "name": "2027 서울봄꽃레이스",
+      "date_display": "2027년4월4일",
+      "date_iso": "2027-04-04",
+      "distances": "하프,10km,5km",
+      "region": "서울",
+      "place": "신정교하부육상트랙구장",
+      "organizer": "(사)대한생활체육마라톤협회",
+      "contact": "1644-4219",
+      "registration_period": "2026년12월25일~2027년3월15일",
+      "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42065"
+    },
+    {
+      "id": "42062",
+      "name": "국립창원대&MBC경남 제3회 벚꽃마라톤",
+      "date_display": "2027년4월4일",
+      "date_iso": "2027-04-04",
+      "distances": "10km,5km",
+      "region": "경남",
+      "place": "국립창원대학교 일원",
+      "organizer": "국립창원대학교, MBC경남",
+      "contact": "055-213-2674",
+      "registration_period": "2027년1월11일~2027년2월12일",
+      "homepage": "http://run.cwnu.ac.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42062"
     },
     {
       "id": "41977",
@@ -14762,6 +14882,21 @@
       "homepage": "http://cndu.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42034"
+    },
+    {
+      "id": "42058",
+      "name": "2027 성남 런 페스티벌(예정)",
+      "date_display": "2027년4월10일",
+      "date_iso": "2027-04-10",
+      "distances": "10km,5km",
+      "region": "경기",
+      "place": "탄천종합운동장",
+      "organizer": "성남런페스티벌조직위",
+      "contact": "070-8843-0302",
+      "registration_period": "2027년1월24일~2027년2월15일",
+      "homepage": "http://www.snrun.co.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42058"
     },
     {
       "id": "41970",
@@ -14912,6 +15047,21 @@
       "homepage": "http://runsongdo.co.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42049"
+    },
+    {
+      "id": "42054",
+      "name": "제18회 성지순례222 울트라마라톤",
+      "date_display": "2027년4월23일",
+      "date_iso": "2027-04-23",
+      "distances": "222K",
+      "region": "서울",
+      "place": "명동대성당 가톨릭회관",
+      "organizer": "가톨릭마라톤동호회",
+      "contact": "010-2929-3955",
+      "registration_period": "2027년1월10일~2027년3월31일",
+      "homepage": "http://cprun222k.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42054"
     },
     {
       "id": "41946",
@@ -15152,6 +15302,21 @@
       "homepage": "http://www.bsama.co.kr/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42017"
+    },
+    {
+      "id": "42061",
+      "name": "2027 제24회 빛고을울트라마라톤",
+      "date_display": "2027년6월12일",
+      "date_iso": "2027-06-12",
+      "distances": "100km,50km",
+      "region": "광주",
+      "place": "전남광주통합특별시청 야외광장",
+      "organizer": "빛고을울트라조직위원회",
+      "contact": "010-6804-6006",
+      "registration_period": "2027년1월1일~2027년5월12일",
+      "homepage": "http://gj100k.org",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42061"
     },
     {
       "id": "42024",
