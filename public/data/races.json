@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:32:10.595Z",
+  "updatedAt": "2026-12-23T21:05:45.434Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1029,
   "races": [
@@ -14780,7 +14780,7 @@
     },
     {
       "id": "42060",
-      "name": "2027 영암벚꽃마라톤",
+      "name": "2027 영암벚꽃전국마라톤대회",
       "date_display": "2027년4월3일",
       "date_iso": "2027-04-03",
       "distances": "10km,5km",
