@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:58:11.119Z",
+  "updatedAt": "2026-12-24T15:27:45.467Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1029,
   "races": [
@@ -13999,21 +13999,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42067"
     },
     {
-      "id": "41642",
-      "name": "광주 무등산트레일",
-      "date_display": "2027년1월17일",
-      "date_iso": "2027-01-17",
-      "distances": "20km",
-      "region": "광주",
-      "place": "증심사버스종점 표지석앞",
-      "organizer": "파브코리아/명품",
-      "contact": "010-3526-9120",
-      "registration_period": "2026년12월6일~2027년1월16일",
-      "homepage": "http://www.mtrailrun.kr/",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
-    },
-    {
       "id": "41957",
       "name": "2027 북극곰 마라톤",
       "date_display": "2027년1월23일",
@@ -14434,6 +14419,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42059"
     },
     {
+      "id": "41642",
+      "name": "서울 관악산트레일",
+      "date_display": "2027년3월7일",
+      "date_iso": "2027-03-07",
+      "distances": "14km",
+      "region": "서울",
+      "place": "낙성공원동상앞(낙성대로77)",
+      "organizer": "파브코리아/명품",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년12월6일~2027년1월16일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
+    },
+    {
       "id": "41959",
       "name": "2027 무주 반딧불 하프 마라톤",
       "date_display": "2027년3월7일",
@@ -14573,12 +14573,12 @@
       "name": "2027성주참외전국마라톤",
       "date_display": "2027년3월14일",
       "date_iso": "2027-03-14",
-      "distances": "추후안내",
+      "distances": "하프,10km,5km",
       "region": "경북",
       "place": "성주별고을운동장",
       "organizer": "성주군체육회",
       "contact": "054-931-1414",
-      "registration_period": "2026년12월28일~2026년12월31일",
+      "registration_period": "2026년12월28일~2026년12월30일",
       "homepage": "http://sjmelon.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42005"
@@ -14820,7 +14820,7 @@
       "contact": "1644-4219",
       "registration_period": "2026년12월25일~2027년3월15일",
       "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42065"
     },
     {
@@ -14893,7 +14893,7 @@
       "place": "탄천종합운동장",
       "organizer": "성남런페스티벌조직위",
       "contact": "070-8843-0302",
-      "registration_period": "2027년1월24일~2027년2월15일",
+      "registration_period": "2027년1월20일~2027년2월22일",
       "homepage": "http://www.snrun.co.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42058"
