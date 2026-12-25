@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:44:55.689Z",
+  "updatedAt": "2026-12-25T15:30:38.469Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1029,
   "races": [
@@ -14819,7 +14819,7 @@
       "organizer": "(사)대한생활체육마라톤협회",
       "contact": "1644-4219",
       "registration_period": "2026년12월25일~2027년3월15일",
-      "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+      "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr:9002/",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42065"
     },
