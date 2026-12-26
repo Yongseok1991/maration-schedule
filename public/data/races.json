@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:42:23.337Z",
+  "updatedAt": "2026-12-26T14:42:36.414Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1029,
   "races": [
@@ -13864,21 +13864,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41824"
     },
     {
-      "id": "41787",
-      "name": "경주 통포트레일",
-      "date_display": "2026년12월27일",
-      "date_iso": "2026-12-27",
-      "distances": "18km",
-      "region": "경기",
-      "place": "경주남산 통일전주차장",
-      "organizer": "명품트레일런",
-      "contact": "010-3526-9120",
-      "registration_period": "2026년8월29일~2026년12월26일",
-      "homepage": "http://www.mtrailrun.kr/",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41787"
-    },
-    {
       "id": "41806",
       "name": "대회취소",
       "date_display": "2026년12월28일",
@@ -14254,6 +14239,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41991"
     },
     {
+      "id": "41787",
+      "name": "부산 회동호트레일",
+      "date_display": "2027년2월28일",
+      "date_iso": "2027-02-28",
+      "distances": "20km",
+      "region": "부산",
+      "place": "선한청지기교회앞 소공원",
+      "organizer": "명품트레일런",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년12월17일~2027년2월28일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41787"
+    },
+    {
       "id": "41918",
       "name": "2027 대구마라톤",
       "date_display": "2027년2월28일",
@@ -14393,7 +14393,7 @@
       "name": "2027 안양천 새봄맞이 마라톤",
       "date_display": "2027년3월6일",
       "date_iso": "2027-03-06",
-      "distances": "하프,10km,5km",
+      "distances": "하프,10km,5km,32 km",
       "region": "서울",
       "place": "신정교 하부 영롱이 억새구장",
       "organizer": "(사)국민성공시대",
