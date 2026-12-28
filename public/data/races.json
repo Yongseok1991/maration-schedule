@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:54:17.253Z",
+  "updatedAt": "2026-12-28T18:35:24.731Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1029,
   "races": [
@@ -15365,7 +15365,7 @@
     },
     {
       "id": "42003",
-      "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
+      "name": "제40회UTMBINDEX/ITRA지리산트레킹",
       "date_display": "2027년8월15일",
       "date_iso": "2027-08-15",
       "distances": "48km,40km",
