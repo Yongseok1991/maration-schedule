@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T06:00:44.780Z",
+  "updatedAt": "2026-12-29T16:15:24.228Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1029,
+  "count": 1036,
   "races": [
     {
       "id": "40976",
@@ -13999,21 +13999,6 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41957"
     },
     {
-      "id": "42064",
-      "name": "2027 똥바람 알통구보대회",
-      "date_display": "2027년1월23일",
-      "date_iso": "2027-01-23",
-      "distances": "6.32km",
-      "region": "강원",
-      "place": "철원군 승일공원 일원",
-      "organizer": "(재)철원문화재단",
-      "contact": "031-821-9902",
-      "registration_period": "2026년12월24일~2027년1월15일",
-      "homepage": "http://winterrun.co.kr",
-      "status": "접수중",
-      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42064"
-    },
-    {
       "id": "41996",
       "name": "스노우 트레일 런 태백 2027",
       "date_display": "2027년1월24일",
@@ -14027,6 +14012,21 @@
       "homepage": "http://snowtrail.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41996"
+    },
+    {
+      "id": "42064",
+      "name": "2027 똥바람 알통구보대회",
+      "date_display": "2027년1월30일",
+      "date_iso": "2027-01-30",
+      "distances": "6.32km",
+      "region": "강원",
+      "place": "철원군 승일공원 일원",
+      "organizer": "(재)철원문화재단",
+      "contact": "031-821-9902",
+      "registration_period": "2026년12월24일~2027년1월15일",
+      "homepage": "http://winterrun.co.kr",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42064"
     },
     {
       "id": "41993",
@@ -14342,6 +14342,21 @@
       "homepage": "http://jbrun31.com",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42019"
+    },
+    {
+      "id": "42077",
+      "name": "2027 이순신 기부런 페스타",
+      "date_display": "2027년2월28일",
+      "date_iso": "2027-02-28",
+      "distances": "10km,5km,걷기",
+      "region": "충남",
+      "place": "충남 현충사",
+      "organizer": "주식회사 오소컴퍼니",
+      "contact": "010-4985-5878",
+      "registration_period": "2026년12월29일~2027년2월10일",
+      "homepage": "http://asanrun.imweb.me",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42077"
     },
     {
       "id": "41901",
@@ -14704,6 +14719,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42014"
     },
     {
+      "id": "42073",
+      "name": "2027 봄바람 유러닝페스타",
+      "date_display": "2027년3월27일",
+      "date_iso": "2027-03-27",
+      "distances": "10km,5km,4인1조단체전,커플런",
+      "region": "경기",
+      "place": "경기도 남양주시 도농체육공원",
+      "organizer": "유러닝페스타 운영위원회",
+      "contact": "010-8017-1833",
+      "registration_period": "2026년12월28일~2026년2월28일",
+      "homepage": "http://urfesta.com/2027/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42073"
+    },
+    {
       "id": "41875",
       "name": "제3회 영광광풍마라톤",
       "date_display": "2027년3월28일",
@@ -14955,8 +14985,23 @@
       "contact": "010-0625-9898",
       "registration_period": "2026년12월30일~2027년1월31일",
       "homepage": "http://buan.myrunup.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42053"
+    },
+    {
+      "id": "42070",
+      "name": "제20회 영남일보 국제 하프마라톤",
+      "date_display": "2027년4월11일",
+      "date_iso": "2027-04-11",
+      "distances": "하프,10km,5km",
+      "region": "대구",
+      "place": "대구스타디움",
+      "organizer": "영남일보",
+      "contact": "1600-3949",
+      "registration_period": "2027년1월20일~2027년2월26일",
+      "homepage": "http://ynmarathon.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42070"
     },
     {
       "id": "41930",
@@ -14987,6 +15032,21 @@
       "homepage": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42050"
+    },
+    {
+      "id": "42068",
+      "name": "제4회 아산신정호 트레일",
+      "date_display": "2027년4월17일",
+      "date_iso": "2027-04-17",
+      "distances": "100km,45km,25km",
+      "region": "충남",
+      "place": "아산신정호 국민관광지",
+      "organizer": "아산신정호트레일런조직위",
+      "contact": "010-2412-5294",
+      "registration_period": "2026년12월21일~2027년3월31일",
+      "homepage": "http://astrail.kr",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42068"
     },
     {
       "id": "41627",
@@ -15124,6 +15184,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42043"
     },
     {
+      "id": "42071",
+      "name": "2027 제1회 안동낙동강마라톤",
+      "date_display": "2027년4월25일",
+      "date_iso": "2027-04-25",
+      "distances": "하프,10km,5km",
+      "region": "경북",
+      "place": "안동 탈춤공원",
+      "organizer": "안동시육상연맹",
+      "contact": "1600-3949",
+      "registration_period": "2027년1월27일~2027년3월5일",
+      "homepage": "http://andong.dnk.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42071"
+    },
+    {
       "id": "42028",
       "name": "제5회 덕유산 육십령 구천동종주",
       "date_display": "2027년5월2일",
@@ -15152,6 +15227,21 @@
       "homepage": "http://dhultra.kr",
       "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42048"
+    },
+    {
+      "id": "42069",
+      "name": "대전 디트레일레이스 스프링 인 대덕",
+      "date_display": "2027년5월8일",
+      "date_iso": "2027-05-08",
+      "distances": "10km,50K,28K",
+      "region": "대전",
+      "place": "대덕구 장동 계족산 황토길입구",
+      "organizer": "사단법인 대전산악연맹",
+      "contact": "042-544-3809",
+      "registration_period": "2027년1월1일~2027년3월31일",
+      "homepage": "http://dtrail.co.kr",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42069"
     },
     {
       "id": "41907",
@@ -15422,6 +15512,21 @@
       "homepage": "http://www.chultra.kr/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41236"
+    },
+    {
+      "id": "42076",
+      "name": "이봉주 보스턴제패기념 제27회 홍성마라톤",
+      "date_display": "2027년10월9일",
+      "date_iso": "2027-10-09",
+      "distances": "하프,10km,5km,10km커플런",
+      "region": "충남",
+      "place": "홍주 종합경기장",
+      "organizer": "홍성군체육회",
+      "contact": "02-2467-4488",
+      "registration_period": "2027년3월2일~2027년4월13일",
+      "homepage": "http://amarunhs.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42076"
     },
     {
       "id": "41955",
