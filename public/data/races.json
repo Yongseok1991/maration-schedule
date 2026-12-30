@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:15:24.228Z",
+  "updatedAt": "2026-12-30T05:01:59.053Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1036,
   "races": [
@@ -14728,9 +14728,9 @@
       "place": "경기도 남양주시 도농체육공원",
       "organizer": "유러닝페스타 운영위원회",
       "contact": "010-8017-1833",
-      "registration_period": "2026년12월28일~2026년2월28일",
+      "registration_period": "2026년12월28일~2027년2월26일",
       "homepage": "http://urfesta.com/2027/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42073"
     },
     {
