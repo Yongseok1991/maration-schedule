@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T05:01:59.053Z",
+  "updatedAt": "2026-12-30T15:53:46.720Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1036,
+  "count": 1038,
   "races": [
     {
       "id": "40976",
@@ -13935,7 +13935,7 @@
       "contact": "042-638-1080",
       "registration_period": "2026년10월12일~2026년12월30일",
       "homepage": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41919"
     },
     {
@@ -14595,7 +14595,7 @@
       "contact": "054-931-1414",
       "registration_period": "2026년12월28일~2026년12월30일",
       "homepage": "http://sjmelon.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42005"
     },
     {
@@ -14940,7 +14940,7 @@
       "contact": "070-7766-1238",
       "registration_period": "2026년12월3일~2026년12월30일",
       "homepage": "http://k-player.or.kr/incheon2027",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41970"
     },
     {
@@ -15259,6 +15259,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41907"
     },
     {
+      "id": "42079",
+      "name": "FAAB 한강 브릿지런",
+      "date_display": "2027년5월15일",
+      "date_iso": "2027-05-15",
+      "distances": "65km",
+      "region": "서울",
+      "place": "구리 한강 시민공원",
+      "organizer": "파브코리아",
+      "contact": "010-3526-9120",
+      "registration_period": "2026년12월30일~2027년5월14일",
+      "homepage": "http://www.mtrailrun.kr/",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42079"
+    },
+    {
       "id": "41967",
       "name": "소아암환우돕기 제24회 서울시민마라톤",
       "date_display": "2027년5월16일",
@@ -15497,6 +15512,21 @@
       "homepage": "http://www.isunshintrail.com/",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41950"
+    },
+    {
+      "id": "42078",
+      "name": "제20회 가평자라섬 전국 마라톤",
+      "date_display": "2027년9월26일",
+      "date_iso": "2027-09-26",
+      "distances": "하프,10km,5km",
+      "region": "경기",
+      "place": "가평자라섬 행사장",
+      "organizer": "가평군체육회, 세계일보",
+      "contact": "02-2467-4488",
+      "registration_period": "2027년3월8일~2027년5월31일",
+      "homepage": "http://gprun.com/",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42078"
     },
     {
       "id": "41236",
