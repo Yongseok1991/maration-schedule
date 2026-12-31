@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:50:08.779Z",
+  "updatedAt": "2026-12-31T05:06:00.153Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
   "count": 1038,
   "races": [
@@ -14593,9 +14593,9 @@
       "place": "성주별고을운동장",
       "organizer": "성주군체육회",
       "contact": "054-931-1414",
-      "registration_period": "2026년12월28일~2026년12월30일",
+      "registration_period": "2026년12월28일~2026년12월31일",
       "homepage": "http://sjmelon.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42005"
     },
     {
@@ -15035,7 +15035,7 @@
     },
     {
       "id": "42068",
-      "name": "제4회 아산신정호 트레일",
+      "name": "제4회 아산신정호 울트라 트레일런",
       "date_display": "2027년4월17일",
       "date_iso": "2027-04-17",
       "distances": "100km,45km,25km",
