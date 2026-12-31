@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T05:06:00.153Z",
+  "updatedAt": "2026-12-31T16:00:52.107Z",
   "source": "http://www.roadrun.co.kr/schedule/list.php,http://www.roadrun.co.kr/schedule/list.php#year=2026&month=all,http://www.roadrun.co.kr/schedule/list.php#year=2027&month=all",
-  "count": 1038,
+  "count": 1040,
   "races": [
     {
       "id": "40976",
@@ -13920,7 +13920,7 @@
       "contact": "031-213-4749",
       "registration_period": "2026년12월8일~2026년12월31일",
       "homepage": "http://comport.kr/sub/NEVERSTOP/index.html",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42027"
     },
     {
@@ -13965,7 +13965,7 @@
       "contact": "010-6204-4573",
       "registration_period": "2026년11월14일~2026년12월31일",
       "homepage": "http://jcaaf.com/",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41975"
     },
     {
@@ -14010,7 +14010,7 @@
       "contact": "010-5605-9059",
       "registration_period": "2026년11월25일~2026년12월31일",
       "homepage": "http://snowtrail.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41996"
     },
     {
@@ -14190,7 +14190,7 @@
       "contact": "042-638-1080",
       "registration_period": "2026년9월17일~2026년12월31일",
       "homepage": "http://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41878"
     },
     {
@@ -14295,7 +14295,7 @@
       "contact": "031-575-7243",
       "registration_period": "2026년11월20일~2026년12월31일",
       "homepage": "http://ggimarathon.com",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41983"
     },
     {
@@ -14595,7 +14595,7 @@
       "contact": "054-931-1414",
       "registration_period": "2026년12월28일~2026년12월31일",
       "homepage": "http://sjmelon.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42005"
     },
     {
@@ -14775,7 +14775,7 @@
       "contact": "055-931-9625",
       "registration_period": "2026년12월1일~2026년12월31일",
       "homepage": "http://www.hcmrt.or.kr/ko/index.html",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41980"
     },
     {
@@ -14835,7 +14835,7 @@
       "contact": "031-575-7243",
       "registration_period": "2026년11월23일~2026년12월31일",
       "homepage": "http://www.sobaekmarathon.go.kr",
-      "status": "접수중",
+      "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=41984"
     },
     {
@@ -14867,6 +14867,21 @@
       "homepage": "http://run.cwnu.ac.kr",
       "status": "",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42062"
+    },
+    {
+      "id": "42081",
+      "name": "2027 MBN 상주 벚꽃 마라톤",
+      "date_display": "2027년4월4일",
+      "date_iso": "2027-04-04",
+      "distances": "하프,10km,5km",
+      "region": "경북",
+      "place": "상주시민운동장",
+      "organizer": "MBN, 매일경제, JCI 상주청년회의소",
+      "contact": "02-6052-0221",
+      "registration_period": "2027년1월4일~2027년1월31일",
+      "homepage": "http://marathon-mbnsj.com",
+      "status": "",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42081"
     },
     {
       "id": "41977",
@@ -14910,7 +14925,7 @@
       "contact": "010-2402-3604",
       "registration_period": "2027년1월1일~2027년2월28일",
       "homepage": "http://cndu.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42034"
     },
     {
@@ -15214,6 +15229,21 @@
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42028"
     },
     {
+      "id": "42080",
+      "name": "2027 나눔 레이스 인 고양",
+      "date_display": "2027년5월2일",
+      "date_iso": "2027-05-02",
+      "distances": "하프,10km",
+      "region": "경기",
+      "place": "고양종합운동장(예정)",
+      "organizer": "나눔레이스조직위",
+      "contact": "02-2135-1297",
+      "registration_period": "2026년12월30일~2027년1월30일",
+      "homepage": "http://k-player.or.kr/goyang2027",
+      "status": "접수중",
+      "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42080"
+    },
+    {
       "id": "42048",
       "name": "제20회 대전한밭 울트라마라톤",
       "date_display": "2027년5월8일",
@@ -15233,14 +15263,14 @@
       "name": "대전 디트레일레이스 스프링 인 대덕",
       "date_display": "2027년5월8일",
       "date_iso": "2027-05-08",
-      "distances": "10km,50K,28K",
+      "distances": "하프,10km,65K,50K",
       "region": "대전",
       "place": "대덕구 장동 계족산 황토길입구",
       "organizer": "사단법인 대전산악연맹",
       "contact": "042-544-3809",
       "registration_period": "2027년1월1일~2027년3월31일",
       "homepage": "http://dtrail.co.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42069"
     },
     {
@@ -15405,7 +15435,7 @@
       "contact": "010-6710-2023",
       "registration_period": "2027년1월1일~2027년4월30일",
       "homepage": "http://www.bsama.co.kr/",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42017"
     },
     {
@@ -15420,7 +15450,7 @@
       "contact": "010-6804-6006",
       "registration_period": "2027년1월1일~2027년5월12일",
       "homepage": "http://gj100k.org",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42061"
     },
     {
@@ -15435,7 +15465,7 @@
       "contact": "010-5944-2686",
       "registration_period": "2027년1월1일~2027년3월25일",
       "homepage": "http://www.runmp.kr",
-      "status": "",
+      "status": "접수중",
       "detail_url": "http://www.roadrun.co.kr/schedule/view.php?no=42024"
     },
     {
