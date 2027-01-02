@@ -451,10 +451,60 @@ export function usePerformance(user) {
   };
 
   // 8. 가민 데이터 즉시 증분 동기화 새로고침
+  // 8-1. 배포 환경: Supabase RPC 로 GitHub Actions 수집을 즉시 실행시키고 완료될 때까지 대기
+  //      (/api/garmin-sync 는 Vite 개발 서버에만 존재하므로 배포본에서는 사용할 수 없음)
+  const triggerRemoteSync = async () => {
+    const { data, error } = await supabase.rpc("request_garmin_sync");
+    if (error) throw new Error(error.message || "동기화 요청에 실패했습니다.");
+    if (!data?.ok) {
+      const reason = data?.reason === "not_linked" ? "가민 계정이 연동되어 있지 않습니다." : "로그인이 필요합니다.";
+      throw new Error(reason);
+    }
+
+    // 요청 시각 이후로 last_sync_at 이 갱신되면 수집 완료 (5초 간격, 최대 2분)
+    const requestedAt = new Date(data.requested_at).getTime();
+    let finishedRow = null;
+    for (let i = 0; i < 24; i += 1) {
+      await new Promise((resolve) => setTimeout(resolve, 5000));
+      const { data: row } = await supabase
+        .from("user_garmin_auth")
+        .select("garmin_email, sync_status, last_sync_at, last_error_message")
+        .eq("user_id", userId)
+        .maybeSingle();
+      if (row?.last_sync_at && new Date(row.last_sync_at).getTime() >= requestedAt) {
+        finishedRow = row;
+        break;
+      }
+    }
+
+    await loadActivities();
+    if (selectedActivityId) {
+      await loadLapsForActivity(selectedActivityId);
+    }
+
+    if (!finishedRow) {
+      return { success: true, pending: true };
+    }
+
+    setGarminAuth((prev) => ({ ...prev, ...finishedRow }));
+    try {
+      const authKey = getAuthKey(userId);
+      if (authKey) {
+        localStorage.setItem(authKey, JSON.stringify({ ...garminAuth, ...finishedRow }));
+      }
+    } catch {}
+
+    return { success: true };
+  };
+
   const triggerManualSync = async () => {
     if (!userId) return { error: "로그인이 필요합니다." };
     setSyncing(true);
     try {
+      if (!import.meta.env.DEV && supabase) {
+        return await triggerRemoteSync();
+      }
+
       const email = garminAuth?.garmin_email || "";
       const sessionRes = supabase ? await supabase.auth.getSession() : null;
       const accessToken = sessionRes?.data?.session?.access_token || null;
