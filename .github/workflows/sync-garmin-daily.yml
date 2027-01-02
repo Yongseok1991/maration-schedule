@@ -2,28 +2,24 @@ name: Daily Garmin Running Sync & Analytics
 
 on:
   schedule:
-    # 매일 UTC 19:00 (한국 시간 KST 매일 새벽 04:00 자동 실행 - 데일리 증분 수집 모드)
-    - cron: '0 19 * * *'
+    # 백업 실행: 매일 UTC 18:17 (KST 03:17). GitHub 스케줄은 지연될 수 있어 보조 용도로만 사용.
+    # 주 실행은 Supabase pg_cron 이 workflow_dispatch 로 호출 (KST 08:30, 21:30).
+    - cron: '17 18 * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: '수집 모드 선택 (daily: 데일리 증분, monthly: 월간 증분, full: 초기 전체)'
+        description: '수집 모드 선택 (daily: 최근 7일, monthly: 최근 35일)'
         required: true
         default: 'daily'
         type: choice
         options:
           - daily
           - monthly
-          - full
-      user_id:
-        description: '특정 사용자 UUID (선택 사항)'
-        required: false
-      email:
-        description: '가민 이메일 (선택 사항)'
-        required: false
-      password:
-        description: '가민 비밀번호 (선택 사항)'
-        required: false
+
+# 백업 cron 과 pg_cron 호출이 겹치지 않도록 한 번에 하나만 실행
+concurrency:
+  group: garmin-sync
+  cancel-in-progress: false
 
 jobs:
   sync-garmin:
@@ -46,8 +42,4 @@ jobs:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || 'https://ayvxlbnovvsdupxsotec.supabase.co' }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY || secrets.VITE_SUPABASE_ANON_KEY || 'sb_publishable_1lcq2IVZvi71rgHJrZMvVg_sUse0Vzp' }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ github.event.inputs.email }}" ] && [ -n "${{ github.event.inputs.password }}" ]; then
-            python scripts/sync-garmin.py --mode ${{ github.event.inputs.mode }} --email "${{ github.event.inputs.email }}" --password "${{ github.event.inputs.password }}" --user-id "${{ github.event.inputs.user_id }}"
-          else
-            python scripts/sync-garmin.py --daily-cron --mode daily
-          fi
+          python scripts/sync-garmin.py --daily-cron --mode ${{ github.event.inputs.mode || 'daily' }}
